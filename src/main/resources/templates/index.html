@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Spring Boot Demo</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card {
+            background: #020617;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+        }
+        h1 {
+            color: #38bdf8;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <h1>Simple Spring Boot App</h1>
+    <p th:text="${message}"></p>
+</div>
+</body>
+</html>
